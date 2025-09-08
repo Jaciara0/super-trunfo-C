@@ -1,1 +1,90 @@
+#include <stdio.h>
 
+int main() {
+    //Declaração das variáveis para primeira carta
+    char estado1[20] = "Ceará";
+    char codigo1[20] = "F01";
+    char nome_cidade1[20] = "Fortaleza";
+    int populacao1 = 2687000;
+    float area1 = 314.9;
+    float pib1 = 143.5;
+    int pontos_turisticos1 = 10;
+
+    //Declaração das variáveis para segunda carta
+    char estado2[20] = "Bahia";
+    char codigo2[20] = "F02";
+    char nome_cidade2[20] = "Salvador";
+    int populacao2 = 2923000;
+    float area2 = 706.8;
+    float pib2 = 135.5;
+    int pontos_turisticos2 = 10;
+
+    //Solicitação dos dados da primeira carta
+    printf("Digite os dados da primeira carta:\n");
+
+    printf("Digite o estado (A-H): ");
+    scanf(" %s", estado1);
+
+    printf("Digite o código da carta: ");
+    scanf("%3s", codigo1);
+
+    printf("Digite o nome da cidade: ");
+    scanf("%s", nome_cidade1);
+
+    printf("Digite a população: ");
+    scanf("%d", &populacao1);
+
+    printf("Digite a área (Km²): ");
+    scanf("%f", &area1);
+
+    printf("Digite o PIB (bilhões): ");
+    scanf("%f", &pib1);
+
+    printf("Digite o número de pontos turísticos: ");
+    scanf("%d", &pontos_turisticos1);
+
+    //Solicitação dos dados da segunda carta
+    printf("Digite os dados da segunda carta:\n");
+
+    printf("Digite o estado (A-H): ");
+    scanf("%s", estado2);
+
+    printf("Digite o código: ");
+    scanf("%s", codigo2);
+
+    printf("Digite o nome da cidade: ");
+    scanf("%s", nome_cidade2);
+
+    printf("Digite a população: ");
+    scanf("%d", &populacao2);
+
+    printf("Digite a área: ");
+    scanf("%f", &area2);
+
+    printf("Digite o PIB: ");
+    scanf("%f", &pib2);
+
+    printf("Digite o número de pontos turísticos: ");
+    scanf("%d", &pontos_turisticos2);
+
+    //Exibição dos resultados - CARTA 1
+    printf("\nDados da primeira carta:\n");
+    printf("Estado: %s\n", estado1);
+    printf("Código: %s\n", codigo1);
+    printf("Nome da cidade: %s\n", nome_cidade1);
+    printf("População: %d\n", populacao1);
+    printf("Área: %.2f Km²\n", area1);
+    printf("PIB: %.2f bilhões\n", pib1);
+    printf("Pontos turísticos: %d\n", pontos_turisticos1);
+
+    //Exibição dos resultados - CARTA 2
+    printf("\nDados da segunda carta:\n");
+    printf("Estado: %s\n", estado2);
+    printf("Código: %s\n", codigo2);
+    printf("Nome da cidade: %s\n", nome_cidade2);
+    printf("População: %d\n", populacao2);
+    printf("Área: %.2f Km²\n", area2);
+    printf("PIB: %.2f bilhões\n", pib2);
+    printf("Pontos turísticos: %d\n", pontos_turisticos2);
+
+}
