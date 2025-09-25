@@ -91,6 +91,10 @@ int main() {
     float score2 = (populacao2 / area2) * (pib2 / pontos_turisticos2) * (densidade_populacional2 / pib_per_capita2);
     printf("Score da segunda carta: %.2f\n", score2);
 
+    // Cálculo do Super Poder para cada carta
+    float super_poder1 = (float)populacao1 / area1 + pib1 + (float)pontos_turisticos1 + pib_per_capita1 + (1000.0 / densidade_populacional1);
+    float super_poder2 = (float)populacao2 / area2 + pib2 + (float)pontos_turisticos2 + pib_per_capita2 + (1000.0 / densidade_populacional2);
+
 
     //Exibição dos resultados - CARTA 1
     printf("\nDados da primeira carta:\n");
@@ -115,6 +119,28 @@ int main() {
     printf("Pontos turísticos: %d\n", pontos_turisticos2);
     printf("Densidade populacional: %.2f hab/km²\n", densidade_populacional2);
     printf("PIB per capita: %.2f reais\n", pib_per_capita2);
+
+    // Comparação das cartas atributo a atributo
+    printf("\nComparação dos scores:\n");
+
+    // População (maior vence)
+    printf("População: %d\n", populacao1 > populacao2);
+
+    // Área (maior vence)
+    printf("Área: %d\n", area1 > area2);
+
+    // PIB (maior vence)
+    printf("PIB: %d\n", pib1 > pib2);
+
+    // Pontos turísticos (maior vence)
+    printf("Pontos turísticos: %d\n", pontos_turisticos1 > pontos_turisticos2);
+
+    // Densidade populacional (maior vence)
+    printf("Densidade populacional: %d\n", densidade_populacional1 > densidade_populacional2);
+
+    // PIB per capita (maior vence)
+    printf("PIB per capita: %d\n", pib_per_capita1 > pib_per_capita2);
+
     return 0;
 
 }
